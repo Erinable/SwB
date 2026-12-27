@@ -2,6 +2,20 @@
 
 This file records changes in each release. It follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.13] - 2026-12-27
+
+### Fixed
+
+Agents with standing owner access can read Slack and GitHub sink deliveries with `event_get` during a third-party window. Owner tools stay paused in that window. [#310](https://github.com/ZhehanZhang/SwB/pull/310)
+
+### Added
+
+A sink accepts `receiver`, the agent that reads its deliveries with `event_get`. [#310](https://github.com/ZhehanZhang/SwB/pull/310)
+
+### Changed
+
+SwB keeps webhook payloads for 7 days by default. The owner can change this in the console Settings page. [#310](https://github.com/ZhehanZhang/SwB/pull/310)
+
 ## [1.1.12] - 2026-12-21
 
 ### Added
